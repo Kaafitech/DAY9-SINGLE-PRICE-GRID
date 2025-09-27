@@ -1,0 +1,156 @@
+@import url("https://fonts.googleapis.com/css2?family=Karla:ital,wght@0,200..800;1,200..800&display=swap");
+
+:root {
+  --Teal500: hsl(179, 62%, 43%);
+  --Green400: hsl(71, 73%, 54%);
+  --Teal100: hsl(204, 43%, 93%);
+  --Gray500: hsl(218, 22%, 67%);
+}
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+.text-preset-1 {
+  font: 700 24px/28px "Karla", sans-serif;
+  letter-spacing: -0.3px;
+}
+
+.text-preset-2 {
+  font: 700 18px/21px "Karla", sans-serif;
+  letter-spacing: -0.22px;
+}
+
+.text-preset-3 {
+  font: 400 16px/26px "Karla", sans-serif;
+  letter-spacing: -0.2px;
+}
+
+.text-preset-3-bold {
+  font: 700 16px/19px "Karla", sans-serif;
+  letter-spacing: -0.2px;
+}
+
+.text-preset-4 {
+  font: 400 14px/20px "Karla", sans-serif;
+  letter-spacing: -0.17px;
+}
+
+.text-preset-5 {
+  font: 700 32px/37px "Karla", sans-serif;
+  letter-spacing: -0.4px;
+}
+.flex {
+  display: flex;
+}
+
+.flex-col {
+  display: flex;
+  flex-direction: column;
+}
+
+body {
+  background-color: var(--Teal100);
+}
+main {
+  font-size: 16px;
+  font-family: "Karla", sans-serif;
+  display: flex;
+  justify-content: center;
+  min-height: 100vh;
+  align-items: center;
+}
+
+.card {
+  display: grid;
+  grid-template-columns: 1fr;
+  max-width: 311px;
+  background-color: #fff;
+  border-radius: 5px;
+  overflow: hidden;
+  box-shadow: 0 15px 30px 0 hsla(212, 100%, 33%, 0.1488);
+}
+
+.card__header {
+  gap: 24px;
+}
+
+.card__text {
+  gap: 11px;
+}
+
+.card__header h1 {
+  color: var(--Teal500);
+}
+
+.card__header h2 {
+  color: var(--Green400);
+}
+
+.card__header p {
+  color: var(--Gray500);
+}
+
+.card__header,
+.card__footer {
+  flex: 1;
+  padding: 24px;
+}
+
+.txt {
+  gap: 4;
+}
+
+.txt button {
+  background-color: var(--Green400);
+  color: #fff;
+  border: none;
+  cursor: pointer;
+  height: 48px;
+  border-radius: 5px;
+  margin-top: 26px;
+  transition: all 0.3s ease;
+}
+
+.txt button {
+  cursor: pointer;
+}
+
+.price {
+  align-items: center;
+  gap: 11px;
+}
+
+.price span {
+  opacity: 0.5;
+}
+.card__footer {
+  color: #fff;
+  background-color: var(--Teal500);
+  gap: 18px;
+}
+
+.cf {
+  opacity: 0.84;
+}
+
+@media (min-width: 768px) {
+  .card {
+    max-width: 635px;
+    display: flex;
+    flex-direction: column;
+  }
+
+  .card__header,
+  .card__footer {
+    padding: 40px;
+  }
+
+  .cf {
+    opacity: 1;
+  }
+
+  .footer__container {
+    display: flex;
+  }
+}
